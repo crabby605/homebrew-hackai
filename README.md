@@ -3,6 +3,7 @@
 Install the HackAI CLI on macOS:
 
 ```sh
+brew trust --formula crabby605/hackai/hackai
 brew install crabby605/hackai/hackai
 ```
 

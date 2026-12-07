@@ -1,7 +1,6 @@
 class Hackai < Formula
   desc "Privacy-friendly tracker for building with AI coding agents"
   homepage "https://github.com/crabby605/hackai"
-  version "0.4.3"
   license "AGPL-3.0-or-later"
 
   on_macos do
